@@ -1,0 +1,6 @@
+{
+  "feature-flags": {
+    "newDashboard": true,
+    "betaFeature": true
+  }
+}
